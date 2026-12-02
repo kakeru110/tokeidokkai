@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0003411668",
-  "fetchedAt": "2026-11-01T21:54:36.431Z",
+  "fetchedAt": "2026-12-02T14:59:57.714Z",
   "crude": [
     {
       "year": 1950,
@@ -61,6 +61,26 @@
       "year": 2005,
       "deaths": 325941,
       "rate": 258.3
+    },
+    {
+      "year": 2006,
+      "deaths": 329314,
+      "rate": 261
+    },
+    {
+      "year": 2007,
+      "deaths": 336468,
+      "rate": 266.9
+    },
+    {
+      "year": 2008,
+      "deaths": 342963,
+      "rate": 272.3
+    },
+    {
+      "year": 2009,
+      "deaths": 344105,
+      "rate": 273.5
     },
     {
       "year": 2010,
